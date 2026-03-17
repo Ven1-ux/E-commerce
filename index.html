@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venir - Toko Online Profesional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Venir</div>
+        <div class="cart-info">
+            🛒 Keranjang: <span id="cart-count" class="badge">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Gaya Terbaik untuk Anda</h1>
+            <p>Temukan koleksi eksklusif kami dengan kualitas premium.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <h2 class="page-title">Produk Terlaris</h2>
+        
+        <section class="products">
+            <div class="product-card" data-id="1" data-price="150000">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=400&q=80" alt="Sepatu Sneaker Merah">
+                </div>
+                <div class="product-info">
+                    <h3>Sepatu Sneaker Merah</h3>
+                    <p class="price">150000</p>
+                    <button class="add-to-cart">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="2" data-price="75000">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=400&q=80" alt="Kaos Polos">
+                </div>
+                <div class="product-info">
+                    <h3>Kaos Pandi</h3>
+                    <p class="price">75000</p>
+                    <button class="add-to-cart">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+            <div class="product-card" data-id="3" data-price="250000">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=400&q=80" alt="Tas Ransel">
+                </div>
+                <div class="product-info">
+                    <h3>Tas Ransel</h3>
+                    <p class="price">250000</p>
+                    <button class="add-to-cart">Tambah ke Keranjang</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Venir. Hak Cipta Dilindungi.</p>
+    </footer>
+
+    <div id="toast-container"></div>
+
+    <script src="jawa.js"></script>
+</body>
+</html>
